@@ -1,0 +1,63 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+APP/.env
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Packaging / build ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- PyInstaller / auto-py-to-exe ---
+*.spec
+*.exe
+*.dll
+APP/
+APP.zip
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# --- Project data ---
+# Generated PDFs / converted output
+Output/
+# Source spreadsheets (remove this line if you want to track sample inputs)
+Input/
+
+# --- Office / LibreOffice lock & temp files ---
+~$*
+.~lock.*#
+*.tmp
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+test.ipynb
+PDF_to_word.py
